@@ -159,3 +159,9 @@ Cada capa tiene una responsabilidad específica y únicamente se comunica con la
 
 ---
 Proyecto desarrollado para la asignatura **Arquitectura de Software**.
+
+---
+## Test unitarios
+
+python -m unittest tests.test_negocio -v    | 16 tests unitarios
+python -m unittest tests.test_aplicacion -v | 6 tests de integración
